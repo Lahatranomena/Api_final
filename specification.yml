@@ -13,4 +13,14 @@ paths:
             application/json:
               schema:
                 type: object
+components:
+  schemas:
+    object:
+      properties:
+        id:
+          type: integer
+          example: 2
+        reference:
+          type: string
+          example: 'STD24049'
 
