@@ -1,0 +1,16 @@
+openapi: 3.0.0
+info:
+  title: STD24049
+  version: 1.0.0
+  description: This is a specification of STD24049
+paths:
+  /http://localhost:8000:
+    get:
+      description: Swagger UI
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: object
+

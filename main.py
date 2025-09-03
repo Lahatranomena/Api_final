@@ -57,5 +57,4 @@ def get_cars_byid(car: Car):
             List_car[i] == car
             return JSONResponse(content=car.model_dump(), status_code=200)
 
-    List_car.append(car)
-    return JSONResponse(content=car.model_dump(), status_code=201)
+    return JSONResponse(content="Error, id car not found", status_code=404)
